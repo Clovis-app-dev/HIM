@@ -1,0 +1,6 @@
+{
+  "name": "HIM",
+  "description": "Miroir d'identité et de discipline. Suivez vos habitudes, élevez vos standards, devenez HIM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
