@@ -1,0 +1,6 @@
+{
+  "appId": "com.him.discipline",
+  "appName": "HIM",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
